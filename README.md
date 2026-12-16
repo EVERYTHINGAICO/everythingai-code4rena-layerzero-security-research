@@ -19,7 +19,7 @@ This repository contains the audit notes and report, not a copy of the upstream 
 
 ## Status
 
-This is a release candidate for independent research. It is **not** an official Code4rena submission, adjudication result, or statement that the upstream project accepted the finding. See [`PUBLICATION_STATUS.md`](PUBLICATION_STATUS.md) and [`PROVENANCE.md`](PROVENANCE.md).
+Code4rena's public final report already lists the same underlying behavior as low-severity issue L-01, `pay_messaging_fees` using raw `balance(this_contract)`, and reports zero High or Medium findings. This package must therefore be treated as a retrospective/independent analysis with attribution, not as a new unpublished finding. See [`PUBLICATION_STATUS.md`](PUBLICATION_STATUS.md) and [`PROVENANCE.md`](PROVENANCE.md).
 
 ## Reproduction boundary
 
